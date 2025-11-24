@@ -257,4 +257,28 @@ development/
 
 # Claude
 .claude/
-claude.md
+claude.mdlevel.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+*_request_body.json
+api_id.txt
+logo_prompt.txt

@@ -1,12 +1,12 @@
 [project]
-name = "speckle-mcp"
+name = "iflow-mcp_speckle-mcp"
 version = "0.1.0"
 description = "MCP server for Speckle integration"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "mcp>=1.0.0",
-    "specklepy @ file:///C:/Users/mucah/Github/specklepy",
+    "specklepy>=2.0.0",
 ]
 
 [project.scripts]

@@ -127,5 +127,9 @@ def list_models_from_project(
     except Exception as e:
         return f"Error fetching models from project ID {project_id}: {str(e)}"
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the Speckle MCP server."""
     mcp.run(transport="stdio")
+
+if __name__ == "__main__":
+    main()
